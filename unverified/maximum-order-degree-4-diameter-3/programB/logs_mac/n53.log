@@ -1,0 +1,2 @@
+CASE n=53 d=4 p0: starts=1 classes=1 closures=2 solutions=0 unsure=0 complete=true time=0.0s cpu=0.0s
+RESULT n=53 d=4 graphs=0 by_case=[] classes=1 unsure=0 complete=true time=0.0s cpu=0.0s

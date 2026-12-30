@@ -1,0 +1,197 @@
+NOTES ON star_f2: what is searched, every rule that throws something away, why it is right, and which test would notice an error
+================================================================================================================================
+("SOURCE" names the functions of star_f2.rs that contain a rule. K5 = working data of the closure, L5 = the star tables of all vertices, Tb = one table,
+St = a state (graph and candidates), Cfg = settings. The source also contains the older closure of star_f1 (Work, Lists, Tab, build, exact, close, expand):
+it is used only by the comparisons of section 5, by the command test and by slow=1. A production run uses only the functions named here.)
+
+0. SETTING
+n = order, d = 4 (d = 3 only for tests), f = 1 + d + d(d-1) + d(d-1)^2 - n = 53 - n for d = 4.
+"Walk" always means non-backtracking walk (never an edge back at once) of length 0..3. For a graph G and a vertex v
+    W(v) = number of walks from v,   B_i(v) = vertices at distance <= i,   S_2(v) = vertices at distance 2,   r_G(v) = W(v) - |B_3(v)| >= 0.
+Every vertex of B_3(v) is the end of at least one walk, so r counts the "wasted" walks.
+For n > 40 a graph of maximum degree 4 and diameter <= 3 is 4-regular: a vertex of degree <= 3 reaches at most 1+3+9+27 = 40 vertices.
+In a 4-regular graph W(v) = 53, so: diameter <= 3  <=>  r(v) = f for all v  <=>  r(v) <= f for all v.
+A state is a graph G on n labelled vertices with degrees <= 4. H always denotes a completion: a 4-regular graph of diameter <= 3 containing G.
+The program looks for all H up to isomorphism. A state is "covered" when every completion of it is, up to isomorphism, a graph already noted as
+found or a completion of a state that is waiting to be expanded.
+    SOURCE: moore, base_cfg (n, d, f), St::new, St::from_adj, St::link (adds an edge, takes saturated vertices out of all candidate sets), K5::eval (W, B_i, r).
+
+1. THE CASES (complete and disjoint)
+c3: H has a triangle. Start: triangle 0,1,2 with 0-3, 0-4 (each vertex of the triangle has two further neighbours).
+Otherwise H has no triangle.
+q1: exactly one 4-cycle. It has no chord (triangle), its vertices have 2 further neighbours each; two adjacent cycle vertices have no common
+    neighbour (triangle), two opposite ones have none outside the cycle (second 4-cycle). So the 8 further neighbours are different: one start
+    picture with 12 vertices and 12 edges.
+v2: two different 4-cycles with a common vertex. Let v be common to C1 = v,a,w,b and C2 = v,c,u,e. If the pairs {a,b} and {c,e} are disjoint and
+    w != u: start picture "two 4-cycles sharing exactly a vertex", unless other vertices coincide: w in {c,e} or u in {a,b} would give a triangle
+    (w is adjacent to a; w = c is adjacent to v, a is adjacent to v). If w = u: v and w have 3 or 4 common neighbours: K_{2,3} is contained.
+    If the pairs share exactly one element, a = c say: w != u gives the "domino" (4-cycles v,a,w,b and v,a,u,e sharing the edge va; 6 vertices, 7 edges;
+    all six different because there is no triangle); w = u gives K_{2,3} (common neighbours a, b, e). If the pairs are equal: w != u, and a, b have
+    the three common neighbours v, w, u: K_{2,3}. So one of three start pictures is contained in H.
+d1, d2, d3: at least two 4-cycles, no two of them with a common vertex; the smallest distance between two of them is 1, 2 or 3 (it is at most 3
+    because the diameter is). Start pictures: two disjoint 4-cycles joined by an edge / by a path with one inner vertex / d3: by a path with two inner
+    vertices; in d3 the 16 further neighbours of the eight cycle vertices are all different (a common neighbour of two vertices of one cycle
+    gives a triangle or a second 4-cycle at a common vertex, of vertices of different cycles distance <= 2; an edge between the cycles distance 1),
+    so they are put into the start picture. In d1 (qm=1), d2 (qm=2), d3 (qm=3) two 4-cycles at distance < qm are forbidden.
+Otherwise H has girth >= 5. Let p(v) = number of pentagons through v and k = max p.
+pk (k >= 1): the root is a vertex with exactly k pentagons and all p(v) <= k. Start pictures: the root with its 2-ball (17 vertices, a tree) and k edges
+    between its vertices at distance 2 (each such edge is one pentagon through the root, and conversely), all possibilities up to isomorphism, girth >= 5.
+p0: girth >= 6; the root with its 2-ball.
+Which k and which cases are possible (d = 4, H regular). A triangle v,a,b costs 8 at v: v-a-b and v-b-a end at neighbours of v (2), v-a-b-v and v-b-a-v at v (2),
+    v-a-b-x for the two other neighbours x of b ends where v-b-x ends (2), and v-b-a-x likewise (2). A 4-cycle v,a,w,b costs 5: v-a-w and v-b-w have the same
+    end (1), v-a-w-b and v-b-w-a end at neighbours (2), for the two other neighbours x of w v-a-w-x and v-b-w-x have the same end (2). A pentagon v,a,x,y,b
+    costs 2: v-a-x-y and v-b-y-x end at distance 2; different pentagons through v give different such walks. So c3 needs f >= 8, the 4-cycle cases f >= 5,
+    pk needs 2k <= f; the program makes exactly these cases. (v2 needs f >= 10 at the common vertex; it is run for f >= 5 all the same and dies at once if f < 10.)
+    Orders: 53..49 (f = 0..4): only p0, p1, p2 as far as 2k <= f; 48: f = 5; 47: 6; 46: 7; 45: 8 (first order with c3); 44: 9; 43: 10; 42: 11; 41: 12.
+    SOURCE: cases makes the start pictures and the settings of every case (girth = smallest cycle length allowed by the tests of 3.2, 6 for p0; quad = the one
+    4-cycle of q1; qm = 1, 2, 3 for d1, d2, d3; kmax = k); legal tests the start pictures of pk; quads finds the vertices on 4-cycles; the start pictures of pk are
+    made edge by edge and sorted out by Pool::insert, i.e. iso (rule 4.1). The case called c4 in cases is the old single 4-cycle case; it is used only when asked for.
+    The command run without case= takes all cases of the order; prod.py names them one by one.
+TESTS: complete lists of all cubic graphs of diameter <= 3 with 8..20 vertices and of all 4-regular ones with 8..14 vertices, compared with an
+    independent brute-force program (brute.rs) and split into the cases; planted graphs from every case (plant). Fault 6 (one start picture missing) and
+    fault 19 (d1, d2 with qm one too large) must be noticed.
+
+2. SEARCH
+States are expanded in the order of their number of edges. Expanding: close the state (section 3), choose a vertex x with missing edges, and take as
+children the state plus S for every admissible star S at x (a star = the complete set of new neighbours of x in H). Every completion contains exactly
+one star at x, so the children together cover the state, whatever x is. A child is closed; if it is not dead, finished or known, it is stored. A stored
+state always has more edges than the one it comes from, so everything stored will be expanded: the notion "covered" is well founded.
+    SOURCE: search (levels, threads, checkpoints), expand5 (one state), add_star, arrange (a renaming of the vertices, nothing else), Level, pack, unpack (storage; every
+    stored state is unpacked again at once and compared with the original), save, load (checkpoints), put, Level::insert.
+TESTS: test5/descents, plant, complete lists.
+
+3. RULES OF THE CLOSURE (G = state; each rule removes only possibilities that no completion H uses)
+3.1 r bound. All walks of G are walks of H; every vertex of B_3 in H but not in G is the end of a walk of H that is not in G, different vertices give
+    different walks. So r_G(v) <= r_H(v) = f. r_G(v) > f: dead.
+    SOURCE: K5::eval, first test in close6 ("r too large").
+3.2 Short cycles of the case: girth >= 5: |B_2(v)| = number of walks of length <= 2 from v (q1: one less at the four cycle vertices, whose only two walks
+    with the same end are those to the opposite vertex). Girth 4: no two adjacent vertices with a common neighbour. qm: section 1. Short cycles never disappear
+    when edges are added, and distances between 4-cycles only shrink, so a violation is final. p0: no pentagon.
+    SOURCE: close6 ("short cycle", "triangle", "4-cycles too close", "pentagon"), quads_close (qm). For single edges and for pairs of new edges: K5::short_cycles (sets
+    near[x]: vertices that cannot have a new common neighbour with x; no[x]: vertices that cannot be joined to x), used in K5::pairs, K5::build and Tb::inherit.
+3.3 Pentagons: p(v) only grows, and in case pk no vertex of H is on more than k pentagons.
+    SOURCE: K5::pent (count), close6 ("too many pentagons"); new edges: K5::pent1, K5::pent2, and tq, tn in K5::pair, used in K5::pairs and K5::exact.
+3.4 Untouched vertices (degree 0) are interchangeable: any permutation of them is an automorphism of G. So stars are written in canonical form: their
+    untouched members are the lowest untouched vertices. Whenever a vertex x must get q untouched neighbours, the q lowest can be taken: some
+    renaming of H has them. Only one such choice is made at a time, then everything is computed again.
+    SOURCE: next_free, K5::build, K5::rename (canonical stars); close6 (wl and wlog: the q lowest untouched vertices are linked, then 'continue edges'); pref (which vertex first).
+3.5 Formula for one new edge xy (d(x,y) >= 2; x,y touched or not). The new walks from v use xy once. In the direction x->y: from v = x they continue with a walk
+    of length <= 2 from y; from v in N(x) they end in B_1(y) (1 + deg y walks, different ends); every walk of length 2 from v to x gives one with end y.
+    Let g(v,x) = number of walks of length 2 from v to x (v != x). The number of new walks minus the number of new ends outside B_3(v) is
+       v = x:      W_2(y) - |B_2(y) \ B_3(x)|, W_2 = number of walks of length <= 2  (girth >= 5: |B_2(y) n B_3(x)|)
+       v in N(x):  |B_1(y) n B_3(v)| + g(v,x)                                      (g = 0 without triangles)
+       v in S_2(x): g(v,x) - [y not in B_3(v)]                                     (girth >= 5: [y in B_3(v)])
+    The ends in the two directions that are not in B_3(v) are different (if v is in N(x) and N(y) they are neighbours of v's neighbours; if v is in N(x) and
+    S_2(y) the only end in direction y->x is x, a neighbour of v; and so on), so r_{G+xy} - r_G is the sum of both directions, exactly.
+    TEST: form5 compares every value with a plain enumeration of walks (single edges, both directions).
+    SOURCE: K5::dir1 (one direction), K5::pairs (their sum, for every pair of touched vertices); an untouched y: K5::pre, K5::ex.
+3.6 Two new edges xa, xb with a, b not adjacent, without common neighbour and both at distance >= 4 from x ("regular pair"). On top of the two single costs:
+       at x: |B_2(a) n B_2(b) \ B_3(x)|;   at a: |B_1(b) n B_3(a)| (walks a->x->b->.), at b likewise;
+       at u in N(a): [b in B_3(u)] + [u in S_2(b) and x not in B_3(u)], and likewise for N(b);   at u in S_2(a) n S_2(b) \ B_3(x): 1.
+    Reason: with E_1, E_2 = ends of the new walks through only one of the edges and E_12 those through both, the extra cost is (number of walks through both)
+    - |E_12 outside B_3, E_1, E_2| + |E_1 n E_2 outside B_3|; going through the positions of u gives the list; the conditions make every path of length 2 to
+    a or b avoid x and each other. Three new edges, all pairs regular: sum of singles and pairs, minus 1 at every vertex of (B_2(a) n B_2(b) n B_2(e)) \ B_3(x)
+    (at x the union is counted directly). For all other pairs and triples ("odd" ones) the program evaluates r of the enlarged graph from its adjacency
+    (function `whole`). At x itself the formula sum W_2 + g(x,.) - |union of B_2 \ B_3(x)| holds in general, plus 2 for every adjacent pair of members.
+    The pair values do not depend on x apart from the set B_3(x) and are computed once per graph (`pair`).
+    Pentagons: a new edge xy gives a pentagon x-p-z-q-y for each z in S_2(x) n S_2(y); two edges xa, xb give x-a-e-c-b for each c in N(b) n S_2(a) (e the
+    common neighbour of a and c).
+    TEST: form5 (total, verdict, waste of whole random stars, pentagon verdicts, for every girth); cmp, cmp2, cmp3 (section 5). Faults 11, 20, 23.
+    SOURCE: K5::cross and K5::pair (the same numbers, once for one x and once for all x), K5::exact (whole stars, own = value at x), K5::whole (odd stars).
+3.7 Extra cost is never negative, and costs only grow when edges are added; so r_G + sum of the single costs of the edges of a star <= f is necessary, and
+    a star whose exact cost is too high in G can be thrown away for all graphs containing G as long as x has the same edges. That is why star tables are
+    handed from parent to child. (Monotone: more edges mean more walks of the family, each brings at most one new end, and B_3(v) only grows.)
+    SOURCE: K5::build (sum of singles of two members), K5::exact, Tb::inherit.
+3.8 THE SUM OF SMALLEST WASTES. Fix v and a completion H. Split the walks of H from v that are not in G by the vertex w that their first new edge leaves.
+    Let F_w = those that leave G first at w and otherwise lie in G + S_w (S_w = star of w in H \ G). The F_w are disjoint. Every new walk outside all
+    F_w covers at most one new vertex. Hence r_H(v) - r_G(v) >= sum over w of (|F_w| - number of ends of F_w outside B_3(v)). The term of w depends
+    only on G and S_w; let D_w[v] = its minimum over all stars that are still admissible at w. So
+        r_G(v) + sum_w D_w[v] <= f            for all v, otherwise the state is dead.
+    For a set A of new edges at x with ends Y (a star, part of a star or a single edge): the new walks of G + A have their first new edge leaving a vertex of
+    {x} u Y, so they are disjoint from F_w for w not in {x} u Y, and
+        r_{G+A}(v) + sum_{w not in {x} u Y} D_w[v] <= f
+    is necessary. The minimum may be replaced by any lower bound: the program uses for a star S the sum over y in S of the one-directional costs of 3.5 (at x:
+    sum W_2(y) - |union B_2(y) \ B_3(x)|). It is exact for regular stars (test form5) and never too large otherwise, because |union of ends| <= sum.
+    D_w stays valid in a larger graph as long as w has the same edges (monotone as in 3.7; the admissible stars only get fewer), otherwise it is set to 0.
+    When D grows, a table has to be tested again only if its largest total at the last test plus the growth exceeds f (only a matter of speed).
+    TEST: test5 with hidden graphs (bounds are sharp there: r_H = f everywhere); faults 12 (D one too large) and 22 (own D not subtracted).
+    SOURCE: L5.dx[w] = D_w, K5.ds = their sum; K5::exact computes the minimum (mn, mno) while it goes through the stars, K5::waste puts it in; close6 keeps D_w only
+    while adj[w] is unchanged (ds block after the evaluation), tests r + ds ("sum of smallest wastes"), single edges (K5::pairs and the last block) and decides with
+    bs, mx, mxo which tables must be tested again.
+3.9 Candidates. y is a candidate of x if G + xy passes 3.1-3.3, 3.8 and xy is in some admissible star of x and of y. Fewer candidates than missing edges: dead.
+    Equally many: all forced. x needs at least q untouched neighbours: 3.4.
+    SOURCE: K5::pairs, degree rule in close6 ("too few candidates", "forced edge impossible"), and drop_c calls after the tables (an edge that is in no star).
+3.10 Supports. If u is not in B_3(x), H has a path x-a-b-u or shorter. Its first new edge is at x, at the second or at the third vertex:
+    (i) x-t new: then u is t, or in B_2(t), or a candidate of an old neighbour of t, or reached by a new edge t-m with {x,m} in a star of t: then u = m, u in
+    N(m) or (m-u new) {t,u} in a star of m; (ii) t an old neighbour of x, t-m new, u = m, u in N(m), or m-u new with {t,u} in a star of m; (iii) x-t-m old, m-u new.
+    The program collects a superset of all these; if nothing is left the state is dead. If only the star of x can serve u, stars of x without a server
+    are removed; if only the star of one old neighbour t can, stars of t without a server; if only one edge m-u can, it is forced. Such demands are used only
+    until the graph changes. Untouched vertices: four representatives (the lowest) stand for all; with more than four, the 4th stands for one outside
+    the star of x.   TEST: test5; cmp against the older closure (same rules, other code). Fault 13 (servers forgotten).
+    SOURCE: K5::reach (what one new edge t-m brings: gt, far, rt), K5::serve ("pair without support"; demands n0, n1, n2), K5::news (demands whose servers changed),
+    K5::spread (pair tables pt by vertices), the block 'an untouched vertex as the middle of a path' in close6; Tb::meet removes the stars without a server.
+3.11 Tables: no star left: dead. An edge that is in every star of x is forced; if every star of x contains the lowest untouched vertices, they are linked (3.4).
+    SOURCE: Tb::common, Tb::unite, close6 ("no admissible star", forced, wlog).
+3.12 Handing tables on: for a child G' the stars of a vertex x are the old ones that contain all edges x has got since (without these), minus those with a member that
+    is no longer a candidate or with two members that have come too close (3.2). If untouched vertices have been touched meanwhile, the old canonical stars
+    stand for all their renamings: the touched ones are put in in all ways and the rest is written with the lowest untouched vertices of today
+    (`rename`); if x has got new edges as well, the table is made from nothing. TEST: cmp2, cmp3 (child from nothing against child with inherited tables), test5.
+    Faults 14, 15.
+    SOURCE: Tb::inherit, K5::rename, Tb::within (stars with a lost candidate), table block in close6 (when a table may be handed on, renamed or must be made anew).
+3.13 Limits (`batch`, `kb`, `k0`): they only postpone or omit exact tests, i.e. keep more stars than necessary. A stored child is closed again when its turn comes.
+    SOURCE: w.left, full, batch in close6; c.k0 and c.kb in expand5.
+
+4. RULES OF THE SEARCH
+4.1 Merging. Two states are merged only if an explicit bijection takes one edge set to the other (`iso`); then their completions are isomorphic. If the
+    search for a bijection is cut off, both are kept (`unsure` counts these). TEST: fault 3 (merge by a weak invariant), complete lists.
+    SOURCE: colour0, refine (colours, used only to find the bijection), iso (tries colour-preserving bijections and compares all edges), Level::insert, put, Pool::insert_col.
+4.2 Known states. If the graph of a child (before or during its closure) is isomorphic to a stored state with more edges than the one being expanded, all its
+    completions belong to that state, which is expanded later or has been taken over by another thread. The same argument as 4.1. Fault 18.
+    SOURCE: is_known, Level::has (again iso), called in close6 (first lines) and in expand5; `known` looks only at levels with more edges than the state being expanded.
+4.3 Symmetries. An automorphism of G that fixes x maps completions to completions and stars of x to stars of x; stars in one orbit have isomorphic
+    children, one is kept. Every automorphism is built explicitly and checked against all edges. TEST: form5 (each one checked again), fault 17.
+    SOURCE: autos (the automorphisms), boss in expand5 (orbits of the stars).
+4.4 Several vertices looked at. The stars of a first vertex A are tried; each is dead, finished (the graph is noted), known, new, or untried (when A cannot
+    win any more), or equal in status to its representative under 4.3. If a completion H has a star at A that is dead, finished or known (or an image of
+    such a star), H is covered. So before a second vertex B is tried, the table of A may be reduced to the new and untried stars, and everything that follows
+    from the reduced table holds for all completions that are not covered yet. If B then has no new child, the state is covered. Symmetries used at B may
+    move A: if q' = phi(q) are stars of B, a completion with q' is the image of one with q, which is either covered already or treated with q. Finally
+    the children of the vertex with the smallest growth are stored; they cover what is not covered. An incomplete list (A given up) is never used as the
+    list of children. TEST: test5 (whole expansions with a hidden graph), plant and complete lists with these options on and off; faults 16 (untried stars taken as covered) and 21 (one new star dropped).
+    SOURCE: expand5: keep, given, c.red block with Tb::drop_star and Tb::tidy, best (the children of the vertex with the smallest growth).
+4.5 A single new child and nothing known or finished: go on with it instead of storing it (its restricted tables stay valid for the completions not yet covered).
+    SOURCE: expand5: one, last (tables of that child).
+4.6 Choices that cannot affect correctness: branching vertex, order of the choices in 3.4, order of tests, random disturbance (eps, rs, re).
+    The branching vertex: section 2 holds for every x with missing edges. The program looks at the `look` touched vertices with the fewest stars and takes the one with the
+    smallest log(number of new children + 0.1) / (mean number of new edges per child), the growth per edge. A bad choice costs time and nothing else.
+    SOURCE: ord, score, lt, ab in expand5; pref.
+4.7 A finished graph is checked by plain breadth-first search (`bfs_ok`): 4-regular (degree <= d), diameter <= 3; anything else would stop the program.
+    SOURCE: bfs_ok, called for every solution in search.
+
+5. COMPARISONS
+cmp, cmp2, cmp3 (dd=0 switches rule 3.8 off, which the older closure does not have in this form): the older closure (star_f1 rules, separate code, for girth 3
+and 4 with its general evaluator) and the new one must give the same verdict, graph, candidates and star tables; differences are allowed only where the choices
+of 3.4 differ. Any other difference is printed as DIFFERENT.
+    SOURCE: cmd_cmp, cmd_cmp2, cmd_cmp3 (new side close5, old side close with Work).
+
+6. THE TESTS (testall2.py runs all of them; results on the frozen program: tests_f2/SUMMARY.txt)
+Test graphs (all checked: d-regular, diameter <= 3; none comes from another program): my_graphs4.txt = 1,002 graphs of all cases, cubic with 10..20 and 4-regular with
+    19..36 vertices, made by my own programs earlier (my_graphs2.txt), and g_hard4.txt = 1,088 4-regular ones with 35..41 vertices, where the bound f is tight, found by
+    mkg3.rs: a 41-vertex graph gets vertices removed or added and is repaired by switching pairs of edges (simulated annealing). Five of them have 41
+    vertices and a triangle; the complete search of 41 c3 must find them.
+00, 01  complete lists of small orders with the standard options and with seven other sets of options (one of them slow=1: the older closure everywhere).
+02      complete lists of 4-regular graphs of girth >= 5 with 19..23 vertices (1, 2, 8, 127, 3691 of diameter <= 3, from an independent program), n = 26 with girth >= 6 (1 graph).
+03      test5: a random part of a hidden graph H (random names) is closed; then random vertices get their true stars and the state is closed again with inherited tables; every fourth
+        time H is followed through whole expansions down to the end. Every step that drops an edge or star of H, forces an edge that H does not have (up to 3.4) or calls
+        the state dead is a failure. Options, and sometimes a weaker case, at random. test: the same for the older closure.
+04      form5: the numbers of 3.1, 3.3, 3.5, 3.6, 3.8 for random edges and stars, and the automorphisms of 4.3, against a plain enumeration of walks.
+05      cmp, cmp2, cmp3: section 5.
+06      plant: a random part of H (76% of its edges, say) is shown and the whole search is run from there with random options; H must be among the solutions. A search that reaches the
+        class limit counts as no evidence; at least 80% of the searches of every run must finish.
+07      deliberate faults (option fault=): the test list requires that each of them is noticed, in brackets by which test: 1 f one too small [test5]; 3 merging by a weak invariant
+        [lists]; 6 one start picture missing [lists]; 11 the correction for ends reached through three new edges left out [form5]; 12 waste one too large [test5, form5]; 13 supports through
+        present neighbours forgotten [test5]; 14 rename forgets newly touched vertices [test5]; 15 inheritance with too large a set of 'too close' vertices [test5]; 16 untried stars
+        counted as covered [test5; not noticed by lists and plants]; 17 stars merged because their members have equal colours [lists]; 18 'known' by a weak invariant [lists]; 19 qm one too
+        large in the d-cases [lists]; 20 pentagons of a pair one too many [test5, form5]; 21 a new star dropped from the reduced table [test5]; 22 own D not taken out [test5]; 23 odd
+        pairs treated like regular ones [form5; test5 cannot see it, because it only makes the closure weaker].
+resume_test.py: runs cut into pieces (stopped and resumed from the checkpoint) give exactly the same numbers of classes, closures and solutions as uninterrupted ones.

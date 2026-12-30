@@ -1,0 +1,6 @@
+types per k: [0, 1, 4, 13, 33, 76]
+VIOLATION n=22 d=4 case=p13s edges=40 step=0 : killed a state that has a solution
+VIOLATION n=22 d=4 case=p13s edges=38 step=0 : killed a state that has a solution
+VIOLATION n=22 d=4 case=p11d3 edges=35 step=2 : killed a state that has a solution
+typed draws 51 with 634 forbidden types in all
+FUZZ graphs 313 states 2310 forced-edges 1087 solved-outright 200 exclusions 415234 stars 17183 violations 20 0s | draws of type c4s 74 m0 47 m1 84 m2 32 m3 0 | pks 98 d1 411 d2 39 d3 67

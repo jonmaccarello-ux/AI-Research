@@ -1,0 +1,5 @@
+typed runs: 4 types from 4 start states, order [0, 1, 2, 3], start states per type [1, 1, 1, 1]
+n=42 d=4 f=11 case=p2t LOOK=2 positions 2-2 of 0-3
+ profile (edges:states) 18:1 29:2 31:3 32:8 33:9 34:19 35:46 36:67 37:218 38:387 39:967 40:1896 41:5129 42:9105 43:24335 44:40854 45:87443 46:153266 47:245971 48:417063 49:565741 50:813361 51:1005406 52:1175939 53:1308572 54:1270179 55:1157715 56:959718 57:692108 58:451809 59:261471 60:129283 61:56078 62:20782 63:6702 64:1856 65:405 66:70 67:11 68:2
+RESULT n=42 d=4 case=p2t[2:type2] COMPLETE PART=0/1 LOOK=2 classes 10863997 raw 10923253 nodes 311391619 peak waiting 3531836 graphs 0 time 2028.1s
+RESULT n=42 d=4 case=p2t PARTIAL positions 2-2 of 0-3 LOOK=2 classes 10863997 nodes 311391619 peak waiting 3531836 graphs 0 (counted once per type run) time 2028.1s

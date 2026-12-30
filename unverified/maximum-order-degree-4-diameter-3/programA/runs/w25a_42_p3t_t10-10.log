@@ -1,0 +1,5 @@
+typed runs: 13 types from 13 start states, order [3, 7, 0, 2, 1, 8, 9, 4, 10, 5, 11, 6, 12], start states per type [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+n=42 d=4 f=11 case=p3t LOOK=2 positions 10-10 of 0-12
+ profile (edges:states) 19:1 28:2 30:4 32:14 34:45 35:1 36:185 37:132 38:851 39:601 40:3325 41:5037 42:10533 43:26438 44:40275 45:88760 46:150453 47:233205 48:414072 49:522197 50:818827 51:1006395 52:1190414 53:1440053 54:1392847 55:1371317 56:1214794 57:901011 58:642329 59:390603 60:202952 61:93697 62:36429 63:11960 64:3282 65:787 66:146 67:28 68:4 69:1
+RESULT n=42 d=4 case=p3t[10:type11] COMPLETE PART=0/1 LOOK=2 classes 12214007 raw 12339633 nodes 374472318 peak waiting 3845348 graphs 0 time 2575.0s
+RESULT n=42 d=4 case=p3t PARTIAL positions 10-10 of 0-12 LOOK=2 classes 12214007 nodes 374472318 peak waiting 3845348 graphs 0 (counted once per type run) time 2575.1s

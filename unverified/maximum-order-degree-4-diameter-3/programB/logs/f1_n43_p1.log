@@ -1,0 +1,48 @@
+# source frozen/star_f1.rs sha256=96204cf31ff454a9e64b253474c0c11516af4cc110075e6adeb5050b26445b8d
+# exe    frozen/star_f1.exe sha256=86bce5f3048d6464758a048fdaee73f56da6c2b6c88bdef9c795e47d8a72d3c8
+# started 2026-12-24 14:47:01: indep\frozen\star_f1.exe run 43 4 case=p1 threads=2 ck=ck_f1 show=1
+settings: case p1 with 1 start graph(s), Cfg { n: 43, d: 4, f: 10, all: 8796093022207, girth: 5, kmax: 1, look: 1, xkid: 9000, rule: 0, stop: 1, exact: 9000, wide: 9000, slow: false, fault: 0 }
+  p1 edges=17 states=1 waiting=0 classes=0 closures=0 t=0s cpu=0s
+  p1 edges=28 states=2 waiting=1 classes=1 closures=4 t=0s cpu=0s
+  p1 edges=29 states=1 waiting=5 classes=3 closures=12 t=0s cpu=0s
+  p1 edges=30 states=5 waiting=0 classes=4 closures=15 t=0s cpu=0s
+  p1 edges=32 states=9 waiting=13 classes=9 closures=42 t=0s cpu=0s
+  p1 edges=33 states=7 waiting=37 classes=18 closures=82 t=0s cpu=0s
+  p1 edges=34 states=27 waiting=30 classes=25 closures=117 t=0s cpu=0s
+  p1 edges=35 states=20 waiting=105 classes=52 closures=246 t=0s cpu=0s
+  p1 edges=36 states=75 waiting=82 classes=72 closures=327 t=0s cpu=0s
+  p1 edges=37 states=75 waiting=355 classes=147 closures=787 t=0s cpu=0s
+  p1 edges=38 states=271 waiting=396 classes=222 closures=1235 t=1s cpu=1s
+  p1 edges=39 states=270 waiting=1443 classes=493 closures=3009 t=1s cpu=2s
+  p1 edges=40 states=797 waiting=2088 classes=763 closures=4913 t=3s cpu=3s
+  p1 edges=41 states=1186 waiting=5211 classes=1560 closures=10946 t=6s cpu=7s
+  p1 edges=42 states=2803 waiting=8345 classes=2746 closures=19559 t=9s cpu=12s
+  p1 edges=43 states=4448 waiting=16525 classes=5549 closures=39919 t=18s cpu=25s
+  p1 edges=44 states=8360 waiting=27462 classes=9997 closures=74822 t=42s cpu=42s
+  p1 edges=45 states=12999 waiting=47946 classes=18357 closures=139700 t=61s cpu=75s
+  p1 edges=46 states=23369 waiting=67809 classes=31356 closures=244856 t=89s cpu=120s
+  p1 edges=47 states=32128 waiting=107166 classes=54725 closures=432310 t=187s cpu=198s
+  p1 edges=48 states=52682 waiting=126861 classes=86853 closures=693174 t=256s cpu=290s
+    checkpoint: edges=48 left here 12682 of 32682 classes=126853 t=564s cpu=397s
+  p1 edges=49 states=63148 waiting=171355 classes=139535 closures=1115436 t=588s cpu=431s
+  p1 edges=50 states=89738 waiting=168709 classes=202683 closures=1597371 t=831s cpu=575s
+    checkpoint: edges=50 left here 49738 of 69738 classes=242683 t=981s cpu=657s
+  p1 edges=51 states=93063 waiting=172078 classes=292421 closures=2276082 t=1046s cpu=760s
+  p1 edges=52 states=94510 waiting=145823 classes=385484 closures=2936609 t=1198s cpu=921s
+    checkpoint: edges=52 left here 14510 of 34510 classes=465484 t=1295s cpu=1043s
+  p1 edges=53 states=87040 waiting=101184 classes=479994 closures=3590997 t=1312s cpu=1066s
+  p1 edges=54 states=63501 waiting=68505 classes=567034 closures=4164711 t=1448s cpu=1187s
+  p1 edges=55 states=45207 waiting=36263 classes=630535 closures=4554245 t=1545s cpu=1264s
+    checkpoint: edges=55 left here 0 of 5207 classes=675742 t=1597s cpu=1315s
+  p1 edges=56 states=25119 waiting=16667 classes=675742 closures=4826447 t=1597s cpu=1315s
+  p1 edges=57 states=11864 waiting=6801 classes=700861 closures=4968596 t=1614s cpu=1339s
+  p1 edges=58 states=5018 waiting=2296 classes=712725 closures=5031202 t=1625s cpu=1349s
+  p1 edges=59 states=1754 waiting=636 classes=717743 closures=5056851 t=1628s cpu=1353s
+  p1 edges=60 states=518 waiting=136 classes=719497 closures=5065272 t=1629s cpu=1355s
+  p1 edges=61 states=115 waiting=29 classes=720015 closures=5067572 t=1629s cpu=1355s
+  p1 edges=62 states=22 waiting=9 classes=720130 closures=5068047 t=1629s cpu=1355s
+  p1 edges=63 states=8 waiting=1 classes=720152 closures=5068127 t=1629s cpu=1355s
+  p1 edges=64 states=1 waiting=0 classes=720160 closures=5068163 t=1629s cpu=1355s
+  children kept by the closure 734179, different ones 720160
+CASE n=43 d=4 p1: starts=1 classes=720161 closures=5068169 solutions=0 unsure=0 complete=true time=1629.3s cpu=1355.0s
+RESULT n=43 d=4 graphs=0 by_case=[] classes=720161 unsure=0 complete=true time=1629.5s cpu=1355.2s

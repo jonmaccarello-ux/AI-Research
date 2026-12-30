@@ -1,0 +1,4 @@
+engine w25a.exe 1584cbd080611da2
+n=41 d=4 f=12 case=c3 start states 48626 from runs/41_c3.bin check sum 1d3ebb9d43abac47 LOOK=2 PART=17/48 uses 1013 of them (0.2s)
+ profile (edges:states) 42:320 43:458 44:876 45:1141 46:2448 47:2732 48:5620 49:5979 50:9628 51:12608 52:15216 53:19703 54:20850 55:21753 56:20986 57:16927 58:12902 59:8331 60:4332 61:1995 62:805 63:235 64:53 65:17 66:1
+RESULT n=41 d=4 case=c3 COMPLETE PART=17/48 LOOK=2 classes 185916 raw 185887 nodes 5064310 peak waiting 52853 graphs 0 time 187.2s

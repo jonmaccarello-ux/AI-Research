@@ -1,0 +1,23 @@
+# source frozen/star_f2.rs sha256=e6d13c79edc2dd6091cb260f07e5d2d978458f323bcdb8263353ace815cb8dae
+# exe    frozen/star_f2.exe sha256=a730cfa2466b74725b99367461b772f94294665ec4854ff015ea9b9327cd6a8e
+# started 2026-12-24 18:38:56: indep\frozen\star_f2.exe run 48 4 case=q1 threads=1 ck=ck_f2 show=1
+settings: case q1 with 1 start graph(s), Cfg { n: 48, d: 4, f: 5, all: 281474976710655, girth: 5, kmax: 255, look: 2, xkid: 9000, rule: 0, stop: 1, exact: 9000, dd: true, dd2: false, nodd: false, lt: 0.0, ab: 1.1, eps: 0.0, rs: 0, re: 0, rk: 5, k0: 3000, kb: 1000, red: true, wm: 11, ws: 0, strict: false, lookh: 0, maxh: 3, quad: 15, qm: 0, forb: [], look2: 0, batch: 300, slow: false, fault: 0 }
+  q1 edges=12 states=1 waiting=0 classes=0 closures=0 t=0s cpu=0s
+  q1 edges=30 states=1 waiting=2 classes=1 closures=7 t=0s cpu=0s
+  q1 edges=31 states=1 waiting=4 classes=2 closures=14 t=0s cpu=0s
+  q1 edges=32 states=1 waiting=3 classes=3 closures=30 t=0s cpu=0s
+  q1 edges=33 states=1 waiting=5 classes=4 closures=36 t=0s cpu=0s
+  q1 edges=34 states=1 waiting=4 classes=5 closures=53 t=0s cpu=0s
+  q1 edges=35 states=1 waiting=4 classes=6 closures=56 t=0s cpu=0s
+  q1 edges=37 states=3 waiting=4 classes=7 closures=64 t=0s cpu=0s
+  q1 edges=38 states=2 waiting=2 classes=10 closures=99 t=0s cpu=0s
+  q1 edges=40 states=1 waiting=7 classes=12 closures=116 t=0s cpu=0s
+  q1 edges=41 states=2 waiting=5 classes=13 closures=118 t=0s cpu=0s
+  q1 edges=42 states=1 waiting=6 classes=15 closures=123 t=0s cpu=0s
+  q1 edges=44 states=3 waiting=3 classes=16 closures=146 t=0s cpu=0s
+  q1 edges=45 states=3 waiting=0 classes=19 closures=170 t=0s cpu=0s
+  children kept by the closure 21, different ones 21
+CASE n=48 d=4 q1: starts=1 classes=22 closures=180 solutions=0 unsure=0 complete=true time=0.3s cpu=0.2s
+STAT time: own closure of the states 16.5% (755 kcycles each), children 79.9% (1332), rest 3.7%
+STAT closures 180 (1215 us each): passes 2.12, reaching the tables 1.68, rounds 6.94, stars tested 1512; dead by [0.0, 0.0, 0.0, 0.067, 0.244, 0.006, 0.0, 0.0]
+RESULT n=48 d=4 graphs=0 by_case=[] classes=22 unsure=0 complete=true time=0.4s cpu=0.2s

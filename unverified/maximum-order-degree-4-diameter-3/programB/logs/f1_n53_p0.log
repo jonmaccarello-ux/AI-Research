@@ -1,0 +1,8 @@
+# source frozen/star_f1.rs sha256=96204cf31ff454a9e64b253474c0c11516af4cc110075e6adeb5050b26445b8d
+# exe    frozen/star_f1.exe sha256=86bce5f3048d6464758a048fdaee73f56da6c2b6c88bdef9c795e47d8a72d3c8
+# started 2026-12-24 12:07:05: indep\frozen\star_f1.exe run 53 4 case=p0 threads=2 ck=ck_f1 show=1
+settings: case p0 with 1 start graph(s), Cfg { n: 53, d: 4, f: 0, all: 9007199254740991, girth: 6, kmax: 255, look: 1, xkid: 9000, rule: 0, stop: 1, exact: 9000, wide: 9000, slow: false, fault: 0 }
+  p0 edges=16 states=1 waiting=0 classes=0 closures=0 t=0s cpu=0s
+  children kept by the closure 0, different ones 0
+CASE n=53 d=4 p0: starts=1 classes=1 closures=2 solutions=0 unsure=0 complete=true time=0.1s cpu=0.0s
+RESULT n=53 d=4 graphs=0 by_case=[] classes=1 unsure=0 complete=true time=0.1s cpu=0.0s

@@ -1,0 +1,31 @@
+n=41 d=4 f=12 case=p5 start states 123 LOOK=2 PART=0/1 uses 123 of them (0.5s)
+ edges 34 states 1492 (before 2949) waiting 9023 nodes 143386 raw 13793 6.9s
+ edges 36 states 2918 (before 6101) waiting 20466 nodes 353337 raw 30423 19.8s
+ edges 37 states 2179 (before 9019) waiting 26231 nodes 455479 raw 38927 25.4s
+ edges 38 states 4979 (before 11198) waiting 40190 nodes 736757 raw 59001 39.7s
+ edges 39 states 3385 (before 16177) waiting 47682 nodes 886088 raw 70559 52.5s
+ edges 40 states 3236 (before 19562) waiting 60428 nodes 1071605 raw 89678 64.7s
+ edges 41 states 10932 (before 22798) waiting 90052 nodes 1750051 raw 133295 107.4s
+ edges 42 states 5218 (before 33730) waiting 112440 nodes 2118678 raw 164127 131.1s
+ edges 43 states 3346 (before 38948) waiting 121110 nodes 2300067 raw 179082 138.4s
+ edges 44 states 3419 (before 42294) waiting 129439 nodes 2448729 raw 191238 143.9s
+ edges 45 states 5513 (before 45713) waiting 142407 nodes 2710548 raw 210506 152.6s
+ edges 46 states 10204 (before 51226) waiting 162384 nodes 3089816 raw 253655 169.1s
+ edges 47 states 32531 (before 61430) waiting 269019 nodes 5043062 raw 411740 307.9s
+ edges 48 states 26173 (before 93961) waiting 305161 nodes 6106014 raw 476959 349.7s
+ edges 49 states 154118 (before 120134) waiting 537731 nodes 13938370 raw 867756 705.7s
+ edges 50 states 125110 (before 274252) waiting 771419 nodes 19334242 raw 1228614 960.7s
+ edges 51 states 236664 (before 399362) waiting 868134 nodes 28304980 raw 1564764 1289.9s
+ edges 52 states 430302 (before 636026) waiting 1225068 nodes 47192286 raw 2357417 1897.9s
+ edges 53 states 349812 (before 1066328) waiting 1227758 nodes 59383003 raw 2711429 2243.5s
+ edges 54 states 618449 (before 1416140) waiting 1190982 nodes 80492291 raw 3295401 2869.3s
+ edges 55 states 460252 (before 2034589) waiting 1004783 nodes 93827925 raw 3571548 3130.1s
+ edges 56 states 513194 (before 2494841) waiting 740149 nodes 108196474 raw 3820829 3447.7s
+ edges 57 states 372349 (before 3008035) waiting 497832 nodes 117132496 raw 3951191 3688.4s
+ edges 58 states 270722 (before 3380384) waiting 282368 nodes 123098939 raw 4006596 3837.3s
+ edges 59 states 169711 (before 3651106) waiting 137625 nodes 126284557 raw 4031627 3899.6s
+ edges 60 states 84568 (before 3820817) waiting 59894 nodes 127662310 raw 4038503 3931.7s
+ edges 61 states 40595 (before 3905385) waiting 21332 nodes 128250286 raw 4040545 3945.8s
+ edges 62 states 15222 (before 3945980) waiting 6604 nodes 128437270 raw 4041044 3951.5s
+ profile (edges:states) 21:123 28:171 29:155 30:426 31:461 32:753 33:860 34:1492 35:1660 36:2918 37:2179 38:4979 39:3385 40:3236 41:10932 42:5218 43:3346 44:3419 45:5513 46:10204 47:32531 48:26173 49:154118 50:125110 51:236664 52:430302 53:349812 54:618449 55:460252 56:513194 57:372349 58:270722 59:169711 60:84568 61:40595 62:15222 63:4972 64:1355 65:291 66:52 67:10 68:1
+RESULT n=41 d=4 case=p5 COMPLETE PART=0/1 LOOK=2 classes 3967883 raw 4041122 nodes 128506996 peak waiting 1227758 graphs 0 time 3953.5s

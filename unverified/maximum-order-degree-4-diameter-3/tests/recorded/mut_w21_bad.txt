@@ -1,0 +1,6 @@
+types per k: [0, 1, 4, 13, 33, 76]
+VIOLATION n=22 d=4 case=p12d3 edges=12 step=0 : star of 14 missing
+VIOLATION n=38 d=4 case=p4d1 edges=26 step=0 : star of 24 missing
+VIOLATION n=16 d=3 case=p1 edges=15 step=2 : star of 9 missing
+typed draws 7 with 172 forbidden types in all
+FUZZ graphs 313 states 223 forced-edges 81 solved-outright 18 exclusions 40390 stars 1729 violations 20 0s | draws of type c4s 7 m0 6 m1 6 m2 4 m3 0 | pks 9 d1 44 d2 4 d3 6

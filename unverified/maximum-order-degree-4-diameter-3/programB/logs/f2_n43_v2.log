@@ -1,0 +1,29 @@
+# source frozen/star_f2.rs sha256=e6d13c79edc2dd6091cb260f07e5d2d978458f323bcdb8263353ace815cb8dae
+# exe    frozen/star_f2.exe sha256=a730cfa2466b74725b99367461b772f94294665ec4854ff015ea9b9327cd6a8e
+# started 2026-12-24 18:48:08: indep\frozen\star_f2.exe run 43 4 case=v2 threads=5 ck=ck_f2 show=1
+settings: case v2 with 3 start graph(s), Cfg { n: 43, d: 4, f: 10, all: 8796093022207, girth: 4, kmax: 255, look: 2, xkid: 9000, rule: 0, stop: 1, exact: 9000, dd: true, dd2: false, nodd: false, lt: 0.0, ab: 1.1, eps: 0.0, rs: 0, re: 0, rk: 5, k0: 3000, kb: 1000, red: true, wm: 11, ws: 0, strict: false, lookh: 0, maxh: 3, quad: 0, qm: 0, forb: [], look2: 0, batch: 300, slow: false, fault: 0 }
+  v2 edges=6 states=1 waiting=2 classes=0 closures=0 t=0s cpu=0s
+  v2 edges=7 states=1 waiting=1 classes=1 closures=5 t=0s cpu=0s
+  v2 edges=8 states=1 waiting=2 classes=2 closures=15 t=0s cpu=0s
+  v2 edges=47 states=7 waiting=3 classes=3 closures=35 t=0s cpu=0s
+  v2 edges=48 states=1 waiting=21 classes=10 closures=126 t=0s cpu=0s
+  v2 edges=49 states=17 waiting=4 classes=11 closures=132 t=0s cpu=0s
+  v2 edges=50 states=2 waiting=40 classes=28 closures=291 t=0s cpu=0s
+  v2 edges=51 states=38 waiting=3 classes=30 closures=298 t=0s cpu=0s
+  v2 edges=52 states=5 waiting=78 classes=68 closures=819 t=0s cpu=0s
+  v2 edges=53 states=61 waiting=21 classes=73 closures=856 t=0s cpu=0s
+  v2 edges=54 states=12 waiting=117 classes=134 closures=1780 t=0s cpu=0s
+  v2 edges=55 states=84 waiting=33 classes=146 closures=1886 t=0s cpu=0s
+  v2 edges=56 states=17 waiting=103 classes=230 closures=2974 t=4s cpu=0s
+  v2 edges=57 states=81 waiting=28 classes=247 closures=3077 t=4s cpu=0s
+  v2 edges=58 states=17 waiting=35 classes=328 closures=4238 t=5s cpu=1s
+  v2 edges=59 states=13 waiting=24 classes=345 closures=4387 t=6s cpu=1s
+  v2 edges=60 states=18 waiting=6 classes=358 closures=4486 t=7s cpu=1s
+  v2 edges=61 states=10 waiting=2 classes=376 closures=4599 t=10s cpu=1s
+  v2 edges=62 states=1 waiting=1 classes=386 closures=4645 t=10s cpu=1s
+  v2 edges=63 states=1 waiting=0 classes=387 closures=4647 t=10s cpu=1s
+  children kept by the closure 386, different ones 385
+CASE n=43 d=4 v2: starts=3 classes=388 closures=4649 solutions=0 unsure=0 complete=true time=10.2s cpu=0.8s
+STAT time: own closure of the states 34.8% (1584 kcycles each), children 59.5% (358), rest 5.7%
+STAT closures 4649 (225 us each): passes 1.49, reaching the tables 1.33, rounds 5.79, stars tested 792; dead by [0.029, 0.0, 0.039, 0.198, 0.372, 0.018, 0.001, 0.0]
+RESULT n=43 d=4 graphs=0 by_case=[] classes=388 unsure=0 complete=true time=10.7s cpu=1.0s

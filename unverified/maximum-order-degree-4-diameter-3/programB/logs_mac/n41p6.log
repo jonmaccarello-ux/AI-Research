@@ -1,0 +1,3 @@
+CASE n=41 d=4 p6: starts=363 classes=579292 closures=4106116 solutions=6 unsure=0 complete=true time=112.5s cpu=0.0s
+RESULT n=41 d=4 graphs=6 by_case=[p6:6] classes=579292 unsure=0 complete=true time=112.6s cpu=0.0s
+./star run 41 4 case=p6 threads=3 quiet=1  335.37s user 0.43s system 298% cpu 1:52.58 total

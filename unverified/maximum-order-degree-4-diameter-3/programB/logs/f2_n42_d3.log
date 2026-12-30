@@ -1,0 +1,24 @@
+# source frozen/star_f2.rs sha256=e6d13c79edc2dd6091cb260f07e5d2d978458f323bcdb8263353ace815cb8dae
+# exe    frozen/star_f2.exe sha256=a730cfa2466b74725b99367461b772f94294665ec4854ff015ea9b9327cd6a8e
+# started 2026-12-24 23:07:11: indep\frozen\star_f2.exe run 42 4 case=d3 threads=6 ck=ck_f2 show=1
+settings: case d3 with 1 start graph(s), Cfg { n: 42, d: 4, f: 11, all: 4398046511103, girth: 4, kmax: 255, look: 2, xkid: 9000, rule: 0, stop: 1, exact: 9000, dd: true, dd2: false, nodd: false, lt: 0.0, ab: 1.1, eps: 0.0, rs: 0, re: 0, rk: 5, k0: 3000, kb: 1000, red: true, wm: 11, ws: 0, strict: false, lookh: 0, maxh: 3, quad: 0, qm: 3, forb: [], look2: 0, batch: 300, slow: false, fault: 0 }
+  d3 edges=25 states=1 waiting=0 classes=0 closures=0 t=0s cpu=0s
+  d3 edges=27 states=7 waiting=0 classes=1 closures=17 t=0s cpu=0s
+  d3 edges=30 states=10 waiting=7 classes=8 closures=103 t=0s cpu=0s
+  d3 edges=32 states=23 waiting=17 classes=18 closures=276 t=0s cpu=0s
+  d3 edges=33 states=6 waiting=38 classes=41 closures=648 t=0s cpu=0s
+  d3 edges=34 states=7 waiting=34 classes=47 closures=707 t=0s cpu=0s
+  d3 edges=35 states=18 waiting=16 classes=54 closures=740 t=0s cpu=0s
+  d3 edges=36 states=3 waiting=41 classes=72 closures=1193 t=0s cpu=0s
+  d3 edges=37 states=33 waiting=8 classes=75 closures=1244 t=0s cpu=0s
+  d3 edges=38 states=6 waiting=19 classes=108 closures=1777 t=0s cpu=0s
+  d3 edges=40 states=14 waiting=5 classes=114 closures=1807 t=0s cpu=0s
+  d3 edges=41 states=3 waiting=10 classes=128 closures=2196 t=0s cpu=1s
+  d3 edges=42 states=3 waiting=7 classes=131 closures=2216 t=0s cpu=1s
+  d3 edges=43 states=1 waiting=6 classes=134 closures=2248 t=0s cpu=1s
+  d3 edges=44 states=6 waiting=0 classes=135 closures=2257 t=0s cpu=1s
+  children kept by the closure 145, different ones 140
+CASE n=42 d=4 d3: starts=1 classes=141 closures=2337 solutions=0 unsure=0 complete=true time=0.2s cpu=0.6s
+STAT time: own closure of the states 17.1% (471 kcycles each), children 75.2% (208), rest 7.7%
+STAT closures 2337 (348 us each): passes 3.12, reaching the tables 1.24, rounds 3.74, stars tested 454; dead by [0.068, 0.0, 0.02, 0.364, 0.276, 0.003, 0.001, 0.0]
+RESULT n=42 d=4 graphs=0 by_case=[] classes=141 unsure=0 complete=true time=0.4s cpu=0.8s

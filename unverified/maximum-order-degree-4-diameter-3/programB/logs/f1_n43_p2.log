@@ -1,0 +1,68 @@
+# source frozen/star_f1.rs sha256=96204cf31ff454a9e64b253474c0c11516af4cc110075e6adeb5050b26445b8d
+# exe    frozen/star_f1.exe sha256=86bce5f3048d6464758a048fdaee73f56da6c2b6c88bdef9c795e47d8a72d3c8
+# started 2026-12-24 15:15:09: indep\frozen\star_f1.exe run 43 4 case=p2 threads=4 ck=ck_f1 show=1
+settings: case p2 with 4 start graph(s), Cfg { n: 43, d: 4, f: 10, all: 8796093022207, girth: 5, kmax: 2, look: 1, xkid: 9000, rule: 0, stop: 1, exact: 9000, wide: 9000, slow: false, fault: 0 }
+  p2 edges=18 states=4 waiting=0 classes=0 closures=0 t=0s cpu=0s
+  p2 edges=28 states=3 waiting=7 classes=4 closures=14 t=0s cpu=0s
+  p2 edges=29 states=6 waiting=15 classes=7 closures=31 t=1s cpu=0s
+  p2 edges=30 states=14 waiting=23 classes=13 closures=61 t=2s cpu=0s
+  p2 edges=31 states=20 waiting=73 classes=27 closures=154 t=2s cpu=0s
+  p2 edges=32 states=52 waiting=105 classes=47 closures=270 t=2s cpu=0s
+  p2 edges=33 states=55 waiting=300 classes=99 closures=636 t=3s cpu=1s
+  p2 edges=34 states=151 waiting=418 classes=154 closures=1008 t=4s cpu=1s
+  p2 edges=35 states=155 waiting=985 classes=305 closures=1989 t=6s cpu=2s
+  p2 edges=36 states=455 waiting=1277 classes=460 closures=2979 t=8s cpu=3s
+  p2 edges=37 states=524 waiting=3246 classes=915 closures=6306 t=10s cpu=7s
+  p2 edges=38 states=1380 waiting=4408 classes=1439 closures=9838 t=11s cpu=10s
+  p2 edges=39 states=1863 waiting=11746 classes=2819 closures=22415 t=21s cpu=21s
+  p2 edges=40 states=4794 waiting=17212 classes=4682 closures=37548 t=26s cpu=32s
+  p2 edges=41 states=6890 waiting=43326 classes=9476 closures=86306 t=53s cpu=73s
+  p2 edges=42 states=16706 waiting=65848 classes=16366 closures=150376 t=66s cpu=116s
+  p2 edges=43 states=27440 waiting=135179 classes=33072 closures=319340 t=122s cpu=233s
+  p2 edges=44 states=54909 waiting=225746 classes=60512 closures=598423 t=184s cpu=395s
+    checkpoint: edges=44 left here 0 of 14909 classes=115421 t=300s cpu=718s
+  p2 edges=45 states=96345 waiting=389147 classes=115421 closures=1153878 t=303s cpu=718s
+  p2 edges=46 states=171363 waiting=625711 classes=211766 closures=2140837 t=471s cpu=1196s
+    checkpoint: edges=46 left here 91363 of 111363 classes=291766 t=605s cpu=1590s
+  p2 edges=47 states=281987 waiting=1003565 classes=383129 closures=3907591 t=788s cpu=2038s
+    checkpoint: edges=47 left here 201987 of 221987 classes=463129 t=925s cpu=2364s
+    checkpoint: edges=47 left here 21987 of 41987 classes=643129 t=1229s cpu=3107s
+  p2 edges=48 states=486439 waiting=1408228 classes=665116 closures=6767529 t=1271s cpu=3198s
+    checkpoint: edges=48 left here 286439 of 306439 classes=865116 t=1546s cpu=3961s
+    checkpoint: edges=48 left here 26439 of 46439 classes=1125116 t=1867s cpu=4945s
+  p2 edges=49 states=724728 waiting=2019578 classes=1151555 closures=11515506 t=1897s cpu=5044s
+    checkpoint: edges=49 left here 404728 of 424728 classes=1471555 t=2182s cpu=6002s
+  p2 edges=50 states=1097676 waiting=2434649 classes=1876283 closures=18322939 t=2446s cpu=7031s
+    checkpoint: edges=50 left here 1037676 of 1057676 classes=1936283 t=2484s cpu=7177s
+    checkpoint: edges=50 left here 537676 of 557676 classes=2436283 t=2797s cpu=8395s
+    checkpoint: edges=50 left here 17676 of 37676 classes=2956283 t=3109s cpu=9625s
+  p2 edges=51 states=1421142 waiting=2959924 classes=2973959 closures=28489322 t=3120s cpu=9667s
+    checkpoint: edges=51 left here 821142 of 841142 classes=3573959 t=3417s cpu=10828s
+    checkpoint: edges=51 left here 201142 of 221142 classes=4193959 t=3720s cpu=12017s
+  p2 edges=52 states=1795501 waiting=2962667 classes=4395101 closures=40919762 t=3825s cpu=12418s
+    checkpoint: edges=52 left here 1475501 of 1495501 classes=4715101 t=4022s cpu=13071s
+    checkpoint: edges=52 left here 955501 of 975501 classes=5235101 t=4343s cpu=14071s
+    checkpoint: edges=52 left here 275501 of 295501 classes=5915101 t=4644s cpu=15237s
+  p2 edges=53 states=1947068 waiting=2810092 classes=6190602 closures=56395836 t=4772s cpu=15728s
+    checkpoint: edges=53 left here 1467068 of 1487068 classes=6670602 t=4947s cpu=16418s
+    checkpoint: edges=53 left here 587068 of 607068 classes=7550602 t=5253s cpu=17627s
+  p2 edges=54 states=1944967 waiting=2219253 classes=8137670 closures=72529169 t=5457s cpu=18430s
+    checkpoint: edges=54 left here 1624967 of 1644967 classes=8457670 t=5558s cpu=18826s
+    checkpoint: edges=54 left here 664967 of 684967 classes=9417670 t=5859s cpu=20016s
+  p2 edges=55 states=1608231 waiting=1590000 classes=10082637 closures=88166847 t=6075s cpu=20862s
+    checkpoint: edges=55 left here 1308231 of 1328231 classes=10382637 t=6160s cpu=21193s
+    checkpoint: edges=55 left here 208231 of 228231 classes=11482637 t=6461s cpu=22386s
+  p2 edges=56 states=1193391 waiting=913028 classes=11690868 closures=100575583 t=6517s cpu=22607s
+    checkpoint: edges=56 left here 153391 of 173391 classes=12730868 t=6764s cpu=23584s
+  p2 edges=57 states=713712 waiting=444673 classes=12884259 closures=109487926 t=6801s cpu=23727s
+  p2 edges=58 states=358005 waiting=185500 classes=13597971 closures=114583880 t=6953s cpu=24326s
+  p2 edges=59 states=157437 waiting=52030 classes=13955976 closures=116984926 t=7020s cpu=24590s
+  p2 edges=60 states=44606 waiting=13155 classes=14113413 closures=118027815 t=7047s cpu=24697s
+  p2 edges=61 states=11375 waiting=2543 classes=14158019 closures=118294293 t=7053s cpu=24722s
+  p2 edges=62 states=2220 waiting=386 classes=14169394 closures=118359188 t=7055s cpu=24728s
+  p2 edges=63 states=347 waiting=49 classes=14171614 closures=118370727 t=7055s cpu=24729s
+  p2 edges=64 states=45 waiting=4 classes=14171961 closures=118372397 t=7055s cpu=24730s
+  p2 edges=65 states=4 waiting=0 classes=14172006 closures=118372598 t=7055s cpu=24730s
+  children kept by the closure 14792791, different ones 14172006
+CASE n=43 d=4 p2: starts=4 classes=14172010 closures=118372617 solutions=0 unsure=0 complete=true time=7055.2s cpu=24729.5s
+RESULT n=43 d=4 graphs=0 by_case=[] classes=14172010 unsure=0 complete=true time=7059.1s cpu=24729.7s

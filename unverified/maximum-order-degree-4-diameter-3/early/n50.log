@@ -1,0 +1,82 @@
+  frontier level edges=51 states=4 total=4
+  frontier level edges=52 states=7 total=7
+  frontier level edges=53 states=7 total=7
+  frontier level edges=54 states=11 total=11
+  frontier level edges=55 states=12 total=14
+  frontier level edges=56 states=20 total=20
+  frontier level edges=57 states=32 total=32
+  frontier level edges=58 states=37 total=37
+  frontier level edges=59 states=58 total=60
+  frontier level edges=60 states=78 total=80
+  frontier level edges=61 states=75 total=88
+  frontier level edges=62 states=101 total=105
+  frontier level edges=63 states=107 total=121
+  frontier level edges=64 states=163 total=169
+  frontier level edges=65 states=199 total=214
+  frontier level edges=66 states=240 total=293
+  frontier level edges=67 states=253 total=320
+  frontier level edges=68 states=320 total=418
+  frontier level edges=69 states=190 total=319
+  frontier level edges=70 states=167 total=317
+  frontier level edges=71 states=130 total=265
+  frontier level edges=72 states=109 total=228
+  frontier level edges=73 states=139 total=139
+  frontier level edges=74 states=141 total=141
+  frontier level edges=75 states=21 total=28
+  frontier level edges=76 states=8 total=8
+class p1w0 n=50 d=4: balls=4 frontier=0 expanded=3952 merged=7586 unsure=0 direct_solutions=0 t=1.2s
+class p1w0 COMPLETE: states 0/0 nodes=0 calls=0 max/state=0 capped=0 raw_sols=0 dfs_time=0.0s (0 nodes/s) projected_full=0s
+class p1w0 n=50 d=4: noniso solutions = 0 (bfs failures 0)
+  frontier level edges=52 states=1 total=1
+  frontier level edges=53 states=1 total=1
+  frontier level edges=54 states=1 total=1
+  frontier level edges=55 states=1 total=1
+  frontier level edges=56 states=1 total=1
+  frontier level edges=58 states=1 total=1
+class p0w4 n=50 d=4: balls=1 frontier=0 expanded=1061 merged=3978 unsure=0 direct_solutions=0 t=0.5s
+class p0w4 COMPLETE: states 0/0 nodes=0 calls=0 max/state=0 capped=0 raw_sols=0 dfs_time=0.0s (0 nodes/s) projected_full=0s
+class p0w4 n=50 d=4: noniso solutions = 0 (bfs failures 0)
+  frontier level edges=52 states=4 total=4
+  frontier level edges=53 states=4 total=4
+  frontier level edges=54 states=5 total=5
+  frontier level edges=55 states=7 total=7
+  frontier level edges=56 states=6 total=7
+  frontier level edges=57 states=5 total=6
+  frontier level edges=58 states=5 total=6
+  frontier level edges=59 states=6 total=7
+  frontier level edges=60 states=4 total=8
+  frontier level edges=61 states=7 total=7
+  frontier level edges=62 states=6 total=7
+  frontier level edges=63 states=3 total=3
+class p0w3 n=50 d=4: balls=4 frontier=0 expanded=1079 merged=4218 unsure=0 direct_solutions=0 t=0.9s
+class p0w3 COMPLETE: states 0/0 nodes=0 calls=0 max/state=0 capped=0 raw_sols=0 dfs_time=0.0s (0 nodes/s) projected_full=0s
+class p0w3 n=50 d=4: noniso solutions = 0 (bfs failures 0)
+  frontier level edges=52 states=14 total=14
+  frontier level edges=53 states=19 total=19
+  frontier level edges=54 states=26 total=27
+  frontier level edges=55 states=39 total=39
+  frontier level edges=56 states=60 total=61
+  frontier level edges=57 states=79 total=81
+  frontier level edges=58 states=80 total=88
+  frontier level edges=59 states=108 total=117
+  frontier level edges=60 states=141 total=163
+  frontier level edges=61 states=167 total=215
+  frontier level edges=62 states=195 total=263
+  frontier level edges=63 states=259 total=350
+  frontier level edges=64 states=337 total=392
+  frontier level edges=65 states=325 total=378
+  frontier level edges=66 states=236 total=306
+  frontier level edges=67 states=170 total=234
+  frontier level edges=68 states=156 total=212
+  frontier level edges=69 states=103 total=148
+  frontier level edges=70 states=71 total=117
+  frontier level edges=71 states=61 total=80
+  frontier level edges=72 states=7 total=34
+  frontier level edges=73 states=30 total=30
+  frontier level edges=74 states=17 total=17
+  frontier level edges=76 states=2 total=2
+  frontier level edges=77 states=2 total=2
+class p0w2 n=50 d=4: balls=14 frontier=0 expanded=3236 merged=5488 unsure=0 direct_solutions=0 t=1.0s
+class p0w2 COMPLETE: states 0/0 nodes=0 calls=0 max/state=0 capped=0 raw_sols=0 dfs_time=0.0s (0 nodes/s) projected_full=0s
+class p0w2 n=50 d=4: noniso solutions = 0 (bfs failures 0)
+RESULT n=50 d=4 noniso=0 nodes=9328 all_states_done=true classes=all time=3.8s

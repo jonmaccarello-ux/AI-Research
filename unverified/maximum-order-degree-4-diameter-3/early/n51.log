@@ -1,0 +1,53 @@
+  frontier level edges=51 states=1 total=1
+  frontier level edges=52 states=1 total=1
+  frontier level edges=53 states=1 total=1
+  frontier level edges=54 states=2 total=2
+  frontier level edges=55 states=3 total=3
+  frontier level edges=56 states=3 total=3
+  frontier level edges=57 states=2 total=2
+  frontier level edges=58 states=2 total=4
+  frontier level edges=59 states=5 total=5
+  frontier level edges=60 states=4 total=7
+  frontier level edges=61 states=8 total=8
+  frontier level edges=62 states=9 total=10
+  frontier level edges=64 states=3 total=3
+  frontier level edges=65 states=1 total=1
+class p1w0 n=51 d=4: balls=1 frontier=0 expanded=403 merged=1318 unsure=0 direct_solutions=0 t=0.3s
+class p1w0 COMPLETE: states 0/0 nodes=0 calls=0 max/state=0 capped=0 raw_sols=0 dfs_time=0.0s (0 nodes/s) projected_full=0s
+class p1w0 n=51 d=4: noniso solutions = 0 (bfs failures 0)
+  frontier level edges=52 states=1 total=1
+  frontier level edges=53 states=1 total=1
+  frontier level edges=54 states=1 total=1
+  frontier level edges=55 states=1 total=1
+  frontier level edges=56 states=1 total=1
+  frontier level edges=58 states=1 total=1
+  frontier level edges=59 states=1 total=1
+  frontier level edges=60 states=1 total=1
+class p0w3 n=51 d=4: balls=1 frontier=0 expanded=294 merged=1114 unsure=0 direct_solutions=0 t=0.3s
+class p0w3 COMPLETE: states 0/0 nodes=0 calls=0 max/state=0 capped=0 raw_sols=0 dfs_time=0.0s (0 nodes/s) projected_full=0s
+class p0w3 n=51 d=4: noniso solutions = 0 (bfs failures 0)
+  frontier level edges=52 states=4 total=4
+  frontier level edges=53 states=4 total=4
+  frontier level edges=54 states=6 total=6
+  frontier level edges=55 states=7 total=7
+  frontier level edges=56 states=6 total=6
+  frontier level edges=57 states=8 total=8
+  frontier level edges=58 states=7 total=9
+  frontier level edges=59 states=9 total=10
+  frontier level edges=60 states=12 total=13
+  frontier level edges=61 states=11 total=17
+  frontier level edges=62 states=10 total=19
+  frontier level edges=63 states=14 total=23
+  frontier level edges=64 states=22 total=26
+  frontier level edges=65 states=27 total=38
+  frontier level edges=66 states=21 total=32
+  frontier level edges=67 states=15 total=16
+  frontier level edges=68 states=2 total=4
+  frontier level edges=69 states=4 total=6
+  frontier level edges=70 states=5 total=7
+  frontier level edges=71 states=4 total=4
+  frontier level edges=72 states=1 total=1
+class p0w2 n=51 d=4: balls=4 frontier=0 expanded=409 merged=1398 unsure=0 direct_solutions=0 t=0.3s
+class p0w2 COMPLETE: states 0/0 nodes=0 calls=0 max/state=0 capped=0 raw_sols=0 dfs_time=0.0s (0 nodes/s) projected_full=0s
+class p0w2 n=51 d=4: noniso solutions = 0 (bfs failures 0)
+RESULT n=51 d=4 noniso=0 nodes=1106 all_states_done=true classes=all time=1.0s

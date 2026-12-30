@@ -1,0 +1,2 @@
+n=50 d=4 f=3 case=p0 start states 1
+RESULT n=50 d=4 case=p0 frontier 0 searched 0 nodes 1216389 raw 0 graphs 0 time 7.8s

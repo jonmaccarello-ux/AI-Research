@@ -1,0 +1,29 @@
+typed runs: 13 types from 13 start states, order [3, 7, 0, 2, 1, 8, 9, 4, 10, 5, 11, 6, 12], start states per type [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+n=46 d=4 f=7 case=p3t LOOK=2 positions 0-12 of 0-12
+ profile (edges:states) 19:1 32:2 37:3 40:4 43:2
+RESULT n=46 d=4 case=p3t[0:type3] COMPLETE PART=0/1 LOOK=2 classes 12 raw 11 nodes 223 peak waiting 4 graphs 0 time 0.6s
+ profile (edges:states) 19:1 31:2 34:2 37:2 39:2 41:2 43:2 45:2 48:1 49:1 51:1
+RESULT n=46 d=4 case=p3t[1:type7] COMPLETE PART=0/1 LOOK=2 classes 18 raw 20 nodes 930 peak waiting 3 graphs 0 time 3.6s
+ profile (edges:states) 19:1
+RESULT n=46 d=4 case=p3t[2:type0] COMPLETE PART=0/1 LOOK=2 classes 1 raw 0 nodes 1 peak waiting 0 graphs 0 time 0.2s
+ profile (edges:states) 19:1 31:2 34:4 37:5 40:5 43:7 48:1 49:6 51:20 52:1 53:8 54:7 55:5 56:2 57:2 59:1
+RESULT n=46 d=4 case=p3t[3:type2] COMPLETE PART=0/1 LOOK=2 classes 77 raw 102 nodes 4037 peak waiting 28 graphs 0 time 13.2s
+ profile (edges:states) 19:1 31:2 34:4 37:6 40:6 43:9 48:1 49:7 52:14 54:8
+RESULT n=46 d=4 case=p3t[4:type1] COMPLETE PART=0/1 LOOK=2 classes 58 raw 77 nodes 2679 peak waiting 22 graphs 0 time 4.9s
+ profile (edges:states) 19:1
+RESULT n=46 d=4 case=p3t[5:type8] COMPLETE PART=0/1 LOOK=2 classes 1 raw 0 nodes 1 peak waiting 0 graphs 0 time 0.1s
+ profile (edges:states) 19:1 28:2 30:2 33:3 36:3 39:3 41:3 43:4 48:1 49:4 51:20 53:12 54:4 55:2 56:4 57:3 58:2
+RESULT n=46 d=4 case=p3t[6:type9] COMPLETE PART=0/1 LOOK=2 classes 73 raw 96 nodes 3965 peak waiting 22 graphs 0 time 17.9s
+ profile (edges:states) 19:1 32:3 34:3 37:6 39:1 40:6 42:2 43:14 46:15 51:2 52:7 53:1 54:7
+RESULT n=46 d=4 case=p3t[7:type4] COMPLETE PART=0/1 LOOK=2 classes 68 raw 81 nodes 1553 peak waiting 16 graphs 0 time 13.5s
+ profile (edges:states) 19:1 29:2 31:2 33:2 35:3 37:4 40:7 43:7 48:1 49:4 51:11 52:1 53:7 54:3 55:6 56:3 57:5 59:1
+RESULT n=46 d=4 case=p3t[8:type10] COMPLETE PART=0/1 LOOK=2 classes 70 raw 126 nodes 3796 peak waiting 19 graphs 0 time 12.0s
+ profile (edges:states) 19:1 33:2 36:6 38:8 39:3 40:14 41:1 43:28 45:1 46:19 47:10 51:3 52:13 54:34 56:18 57:1
+RESULT n=46 d=4 case=p3t[9:type5] COMPLETE PART=0/1 LOOK=2 classes 162 raw 217 nodes 4591 peak waiting 44 graphs 0 time 22.1s
+ profile (edges:states) 19:1 28:2 30:3 32:3 34:3 37:6 40:4 43:3 48:1 49:2 51:26 52:1 53:28 54:8 55:16 56:31 57:9 58:5 59:1 60:1
+RESULT n=46 d=4 case=p3t[10:type11] COMPLETE PART=0/1 LOOK=2 classes 154 raw 200 nodes 7184 peak waiting 49 graphs 0 time 5.1s
+ profile (edges:states) 19:1 33:3 35:4 38:4 39:6 41:7 43:4 44:6 46:6 47:6 51:1 52:12 53:1 54:38 55:4 56:21 57:2 58:3 59:1 60:1
+RESULT n=46 d=4 case=p3t[11:type6] COMPLETE PART=0/1 LOOK=2 classes 131 raw 150 nodes 4723 peak waiting 42 graphs 0 time 2.4s
+ profile (edges:states) 19:1 30:2 33:4 35:4 37:5 40:8 43:8 48:1 49:8 51:68 52:2 53:39 54:32 55:36 56:26 57:18 58:11 59:1
+RESULT n=46 d=4 case=p3t[12:type12] COMPLETE PART=0/1 LOOK=2 classes 274 raw 373 nodes 12944 peak waiting 77 graphs 0 time 13.3s
+RESULT n=46 d=4 case=p3t COMPLETE positions 0-12 of 0-12 LOOK=2 classes 1099 nodes 46627 peak waiting 77 graphs 0 (counted once per type run) time 109.1s

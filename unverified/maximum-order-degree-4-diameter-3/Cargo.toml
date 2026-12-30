@@ -1,0 +1,35 @@
+# Build everything with:  cargo build --release
+# No external crates are used, so there are no dependencies to pin; rust-toolchain.toml names the compiler version.
+[package]
+name = "n43-verification"
+version = "1.0.0"
+edition = "2015"
+publish = false
+autobins = false
+
+# Program A (needs an x86-64 processor with AVX2)
+[[bin]]
+name = "w21"
+path = "programA/w21.rs"
+[[bin]]
+name = "w25"
+path = "programA/w25.rs"
+
+# Program B (star_f1 runs on any 64-bit processor, star_f2 needs x86-64 with AVX2)
+[[bin]]
+name = "star_f1"
+path = "programB/star_f1_portable.rs"
+[[bin]]
+name = "star_f2"
+path = "programB/star_f2_portable.rs"
+
+# Early programs for the orders 49 to 53
+[[bin]]
+name = "w1"
+path = "early/w1.rs"
+[[bin]]
+name = "ddx"
+path = "early/ddx.rs"
+
+[profile.release]
+opt-level = 3

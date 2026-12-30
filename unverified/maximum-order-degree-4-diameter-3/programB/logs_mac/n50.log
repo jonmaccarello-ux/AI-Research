@@ -1,0 +1,3 @@
+CASE n=50 d=4 p1: starts=1 classes=587 closures=4187 solutions=0 unsure=0 complete=true time=0.5s cpu=0.0s
+CASE n=50 d=4 p0: starts=1 classes=1578 closures=11445 solutions=0 unsure=0 complete=true time=1.0s cpu=0.0s
+RESULT n=50 d=4 graphs=0 by_case=[] classes=2165 unsure=0 complete=true time=1.5s cpu=0.0s

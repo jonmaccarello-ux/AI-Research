@@ -1,0 +1,21 @@
+star_f2 accepted on 2026-12-24, 23:06. status_indep.py counts results of star_f2 only while this file names both hashes.
+star_f2.rs  sha256 e6d13c79edc2dd6091cb260f07e5d2d978458f323bcdb8263353ace815cb8dae
+star_f2.exe sha256 a730cfa2466b74725b99367461b772f94294665ec4854ff015ea9b9327cd6a8e
+
+Why it is accepted
+* Read: every rule in notes_f2.txt checked on paper, and every function that a production run uses, with no error found. Not read line by line: the older closure and the
+  test commands that are in the same file but are not used by a run (without slow=1).
+* Built again from the source: same classes, closures and solutions as the frozen exe in 7 single-thread runs (orders 48, 47, 46, 44 c3, 26 p0, 20 cubic, 11).
+* Test list on the frozen program: 59 tests, 56 pass, 3 FAIL (tests_f2/SUMMARY.txt). Reasons, none of them an error of the new closure:
+  03_test_old: the old test can show no edge at all of a hidden graph. 05_cmp: the OLD closure skips its exact test above 9000 stars; without that limit 67,182 states
+  agree (check/f2cmp). 06_plant_09: too few searches of case d3 finished (0 lost); replaced by 369 of 369 and 105 of 110 found, 0 lost (tests_f2x).
+* Complete lists agree with the known numbers: cubic 8 to 20, degree 4 on 8 to 12 vertices, girth 5 on 19 to 23 (3,691 at 23), girth 6 on 26.
+* Order 41, where graphs exist: c3 gives exactly the 10 graphs of w25, p6 exactly the 6 (check/indep41.py). Its author had not been told the number for c3.
+* Orders 53 to 46 repeated completely: 0 graphs, as with star_f1 and w21/w25.
+* Hidden graphs (orders 35 to 41 and smaller) are never lost, in every case of the split; the test graphs were sorted into cases by separate code.
+
+Known limits
+* Less independent than star_f1: general ideas in words came from me (witness stars, refuted pairs, cheap tests first, look again only at what changed, bytes in parallel,
+  splitting the 4-cycle case). No code was shown.
+* Deliberate fault 21 (one star too many dropped from a reduced table) was noticed only once in 63 seconds of test5.
+* In the largest cases there is no known graph to find: q1, v2, d1, d2, d3 have none on 41 vertices as far as known (case c4 of order 41 has not been searched completely).

@@ -1,0 +1,5 @@
+CASE n=48 d=4 c4: starts=1 classes=13 closures=49 solutions=0 unsure=0 complete=true time=0.1s cpu=0.0s
+CASE n=48 d=4 p2: starts=4 classes=943 closures=6073 solutions=0 unsure=0 complete=true time=0.8s cpu=0.0s
+CASE n=48 d=4 p1: starts=1 classes=2185 closures=14846 solutions=0 unsure=0 complete=true time=1.7s cpu=0.0s
+CASE n=48 d=4 p0: starts=1 classes=7704 closures=53329 solutions=0 unsure=0 complete=true time=3.3s cpu=0.0s
+RESULT n=48 d=4 graphs=0 by_case=[] classes=10845 unsure=0 complete=true time=6.0s cpu=0.0s

@@ -1,0 +1,24 @@
+# source frozen/star_f2.rs sha256=e6d13c79edc2dd6091cb260f07e5d2d978458f323bcdb8263353ace815cb8dae
+# exe    frozen/star_f2.exe sha256=a730cfa2466b74725b99367461b772f94294665ec4854ff015ea9b9327cd6a8e
+# started 2026-12-24 18:38:58: indep\frozen\star_f2.exe run 48 4 case=p2 threads=1 ck=ck_f2 show=1
+settings: case p2 with 4 start graph(s), Cfg { n: 48, d: 4, f: 5, all: 281474976710655, girth: 5, kmax: 2, look: 2, xkid: 9000, rule: 0, stop: 1, exact: 9000, dd: true, dd2: false, nodd: false, lt: 0.0, ab: 1.1, eps: 0.0, rs: 0, re: 0, rk: 5, k0: 3000, kb: 1000, red: true, wm: 5, ws: 0, strict: false, lookh: 0, maxh: 3, quad: 0, qm: 0, forb: [], look2: 0, batch: 300, slow: false, fault: 0 }
+  p2 edges=18 states=4 waiting=0 classes=0 closures=0 t=0s cpu=0s
+  p2 edges=42 states=3 waiting=9 classes=4 closures=37 t=0s cpu=0s
+  p2 edges=43 states=4 waiting=8 classes=7 closures=53 t=0s cpu=0s
+  p2 edges=44 states=4 waiting=11 classes=11 closures=77 t=0s cpu=0s
+  p2 edges=45 states=3 waiting=16 classes=15 closures=120 t=0s cpu=0s
+  p2 edges=46 states=3 waiting=20 classes=18 closures=148 t=0s cpu=0s
+  p2 edges=47 states=4 waiting=21 classes=21 closures=176 t=0s cpu=0s
+  p2 edges=48 states=4 waiting=22 classes=25 closures=207 t=0s cpu=0s
+  p2 edges=49 states=4 waiting=22 classes=29 closures=232 t=0s cpu=0s
+  p2 edges=50 states=22 waiting=0 classes=33 closures=238 t=0s cpu=0s
+  p2 edges=52 states=13 waiting=4 classes=55 closures=407 t=0s cpu=0s
+  p2 edges=53 states=2 waiting=4 classes=68 closures=482 t=0s cpu=0s
+  p2 edges=54 states=2 waiting=7 classes=70 closures=515 t=0s cpu=0s
+  p2 edges=55 states=6 waiting=1 classes=72 closures=531 t=0s cpu=0s
+  p2 edges=56 states=1 waiting=0 classes=78 closures=555 t=1s cpu=0s
+  children kept by the closure 78, different ones 75
+CASE n=48 d=4 p2: starts=4 classes=79 closures=557 solutions=0 unsure=0 complete=true time=0.7s cpu=0.1s
+STAT time: own closure of the states 31.1% (1185 kcycles each), children 59.6% (521), rest 9.2%
+STAT closures 557 (309 us each): passes 2.17, reaching the tables 0.93, rounds 3.57, stars tested 1076; dead by [0.002, 0.0, 0.002, 0.095, 0.226, 0.002, 0.005, 0.0]
+RESULT n=48 d=4 graphs=0 by_case=[] classes=79 unsure=0 complete=true time=0.7s cpu=0.2s

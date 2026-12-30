@@ -1,0 +1,23 @@
+# source frozen/star_f1.rs sha256=96204cf31ff454a9e64b253474c0c11516af4cc110075e6adeb5050b26445b8d
+# exe    frozen/star_f1.exe sha256=86bce5f3048d6464758a048fdaee73f56da6c2b6c88bdef9c795e47d8a72d3c8
+# started 2026-12-24 12:07:39: indep\frozen\star_f1.exe run 49 4 case=p1 threads=2 ck=ck_f1 show=1
+settings: case p1 with 1 start graph(s), Cfg { n: 49, d: 4, f: 4, all: 562949953421311, girth: 5, kmax: 1, look: 1, xkid: 9000, rule: 0, stop: 1, exact: 9000, wide: 9000, slow: false, fault: 0 }
+  p1 edges=17 states=1 waiting=0 classes=0 closures=0 t=0s cpu=0s
+  p1 edges=35 states=1 waiting=3 classes=1 closures=7 t=0s cpu=0s
+  p1 edges=37 states=1 waiting=5 classes=2 closures=14 t=0s cpu=0s
+  p1 edges=39 states=1 waiting=12 classes=3 closures=25 t=0s cpu=0s
+  p1 edges=41 states=1 waiting=15 classes=4 closures=36 t=0s cpu=0s
+  p1 edges=43 states=3 waiting=16 classes=5 closures=47 t=1s cpu=0s
+  p1 edges=44 states=2 waiting=20 classes=8 closures=66 t=2s cpu=0s
+  p1 edges=45 states=6 waiting=22 classes=10 closures=77 t=2s cpu=0s
+  p1 edges=46 states=6 waiting=29 classes=16 closures=118 t=2s cpu=1s
+  p1 edges=47 states=8 waiting=31 classes=22 closures=157 t=2s cpu=1s
+  p1 edges=48 states=5 waiting=32 classes=30 closures=215 t=2s cpu=1s
+  p1 edges=49 states=7 waiting=32 classes=35 closures=253 t=2s cpu=1s
+  p1 edges=50 states=6 waiting=30 classes=42 closures=307 t=3s cpu=1s
+  p1 edges=51 states=30 waiting=0 classes=48 closures=347 t=3s cpu=1s
+  p1 edges=53 states=29 waiting=1 classes=78 closures=513 t=3s cpu=2s
+  p1 edges=54 states=1 waiting=0 classes=107 closures=632 t=3s cpu=2s
+  children kept by the closure 316, different ones 107
+CASE n=49 d=4 p1: starts=1 classes=108 closures=634 solutions=0 unsure=0 complete=true time=3.3s cpu=1.6s
+RESULT n=49 d=4 graphs=0 by_case=[] classes=108 unsure=0 complete=true time=3.3s cpu=1.6s

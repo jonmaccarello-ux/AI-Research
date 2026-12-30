@@ -1,0 +1,16 @@
+n=41 d=4 f=12 case=m0 start states 3 LOOK=2 PART=0/1 uses 3 of them (0.0s)
+ edges 46 states 703 (before 1256) waiting 2725 nodes 109412 raw 7227 7.0s
+ edges 48 states 2228 (before 2175) waiting 8179 nodes 251123 raw 15185 14.7s
+ edges 50 states 5594 (before 5256) waiting 15597 nodes 472190 raw 29319 25.8s
+ edges 51 states 3878 (before 10850) waiting 19672 nodes 610635 raw 37329 31.4s
+ edges 52 states 10206 (before 14728) waiting 30221 nodes 1002544 raw 58357 46.9s
+ edges 53 states 9752 (before 24934) waiting 31588 nodes 1335510 raw 69569 62.8s
+ edges 54 states 16936 (before 34686) waiting 38024 nodes 2010780 raw 93155 109.1s
+ edges 55 states 13141 (before 51622) waiting 35915 nodes 2427880 raw 104276 125.6s
+ edges 56 states 18847 (before 64763) waiting 30209 nodes 3093651 raw 117539 147.7s
+ edges 57 states 14604 (before 83610) waiting 22523 nodes 3503942 raw 124504 158.1s
+ edges 58 states 11582 (before 98214) waiting 14030 nodes 3808553 raw 127633 167.7s
+ edges 59 states 8551 (before 109796) waiting 6966 nodes 3990013 raw 129129 173.4s
+ edges 61 states 2061 (before 122699) waiting 1114 nodes 4103560 raw 129691 182.6s
+ profile (edges:states) 7:1 8:2 12:2 14:2 15:2 16:2 17:4 18:2 20:7 21:1 23:17 26:36 28:8 29:61 31:21 32:102 33:9 34:44 35:150 36:22 37:63 38:144 39:48 40:150 41:27 42:44 43:35 44:157 45:93 46:703 47:216 48:2228 49:853 50:5594 51:3878 52:10206 53:9752 54:16936 55:13141 56:18847 57:14604 58:11582 59:8551 60:4352 61:2061 62:797 63:261 64:64 65:14 66:2
+RESULT n=41 d=4 case=m0 COMPLETE PART=0/1 LOOK=2 classes 125898 raw 129713 nodes 4117460 peak waiting 38024 graphs 0 time 184.4s

@@ -1,0 +1,3 @@
+n=45 d=4 f=8 case=c3 start states 1 LOOK=2 PART=0/1 uses 1 of them (0.0s)
+ profile (edges:states) 5:1 48:1 50:1 52:2 54:6 55:1 56:2
+RESULT n=45 d=4 case=c3 COMPLETE PART=0/1 LOOK=2 classes 14 raw 14 nodes 815 peak waiting 6 graphs 0 time 1.3s

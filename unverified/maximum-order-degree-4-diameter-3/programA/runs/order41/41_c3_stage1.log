@@ -1,0 +1,2 @@
+n=41 d=4 f=12 case=c3 start states 1 LOOK=2 PART=0/1 uses 1 of them (0.0s)
+RESULT n=41 d=4 case=c3 FIRST STAGE below 42 edges PART=0/1 LOOK=2 classes 17428 nodes 738392: 48626 waiting states saved to runs/41_c3.bin check sum 1d3ebb9d43abac47 time 3.5s

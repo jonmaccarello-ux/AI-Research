@@ -1,0 +1,15 @@
+typed runs: 33 types from 40 start states, order [10, 1, 19, 11, 17, 20, 3, 0, 8, 2, 9, 5, 4, 22, 14, 12, 21, 16, 6, 26, 13, 30, 25, 7, 28, 24, 15, 29, 18, 27, 23, 31, 32], start states per type [1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 1, 1, 1, 1, 1, 1, 3, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+n=43 d=4 f=10 case=p4t LOOK=2 positions 27-32 of 0-32
+ profile (edges:states) 20:1 29:2 31:2 33:4 35:12 38:40 40:63 42:123 46:1 47:25 48:206 49:65 50:2871 51:295 52:3029 53:2826 54:2129 55:6666 56:2449 57:3901 58:1809 59:1332 60:734 61:225 62:103 63:36 64:9
+RESULT n=43 d=4 case=p4t[27:type29] COMPLETE PART=0/1 LOOK=2 classes 28958 raw 29298 nodes 1107213 peak waiting 10092 graphs 0 time 406.3s
+ profile (edges:states) 20:2 32:7 35:48 37:90 38:8 39:156 40:27 41:23 42:260 43:25 44:30 45:22 46:4 47:109 48:399 49:334 50:3701 51:2062 52:5646 53:7528 54:6730 55:9518 56:7209 57:5995 58:3773 59:2241 60:877 61:418 62:121 63:35 64:8 65:1
+RESULT n=43 d=4 case=p4t[28:type18] COMPLETE PART=0/1 LOOK=2 classes 57407 raw 58526 nodes 2078156 peak waiting 18957 graphs 0 time 113.8s
+ profile (edges:states) 20:1 29:4 31:7 33:8 35:14 37:18 39:23 41:13 42:63 43:1 44:39 45:3 46:3 47:18 48:68 49:18 50:365 51:69 52:339 53:333 54:324 55:581 56:265 57:302 58:181 59:82 60:33 61:8 62:2 63:2 64:1
+RESULT n=43 d=4 case=p4t[29:type27] COMPLETE PART=0/1 LOOK=2 classes 3188 raw 3635 nodes 118161 peak waiting 1031 graphs 0 time 42.3s
+ profile (edges:states) 20:1 29:2 31:2 34:13 36:25 37:1 38:54 39:10 40:95 41:27 42:157 43:48 44:51 45:51 46:59 47:94 48:254 49:78 50:541 51:604 52:821 53:1993 54:981 55:2531 56:1104 57:1573 58:1055 59:559 60:627 61:188 62:89 63:19 64:4
+RESULT n=43 d=4 case=p4t[30:type23] COMPLETE PART=0/1 LOOK=2 classes 13711 raw 14087 nodes 453530 peak waiting 4210 graphs 0 time 187.7s
+ profile (edges:states) 20:1 29:3 31:8 33:17 35:34 36:1 37:56 38:11 39:118 40:13 41:27 42:159 43:14 44:46 45:17 46:12 47:43 48:216 49:70 50:3158 51:429 52:5162 53:3784 54:5124 55:10033 56:5824 57:7018 58:4542 59:3342 60:1563 61:678 62:262 63:75 64:24 65:4 66:1
+RESULT n=43 d=4 case=p4t[31:type31] COMPLETE PART=0/1 LOOK=2 classes 51889 raw 53370 nodes 1956624 peak waiting 17805 graphs 0 time 96.6s
+ profile (edges:states) 20:1 29:3 31:4 32:7 34:26 36:47 37:1 39:97 41:117 42:2 43:163 44:2 46:1 47:22 48:176 49:37 50:1681 51:314 52:1745 53:2371 54:1671 55:5144 56:2256 57:3246 58:2059 59:1473 60:617 61:243 62:96 63:30 64:7 65:1 66:2
+RESULT n=43 d=4 case=p4t[32:type32] COMPLETE PART=0/1 LOOK=2 classes 23662 raw 27852 nodes 908111 peak waiting 8280 graphs 0 time 43.4s
+RESULT n=43 d=4 case=p4t PARTIAL positions 27-32 of 0-32 LOOK=2 classes 178815 nodes 6621795 peak waiting 18957 graphs 0 (counted once per type run) time 924.3s

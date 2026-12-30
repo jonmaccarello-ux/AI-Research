@@ -1,0 +1,12 @@
+# source frozen/star_f2.rs sha256=e6d13c79edc2dd6091cb260f07e5d2d978458f323bcdb8263353ace815cb8dae
+# exe    frozen/star_f2.exe sha256=a730cfa2466b74725b99367461b772f94294665ec4854ff015ea9b9327cd6a8e
+# started 2026-12-24 18:48:46: indep\frozen\star_f2.exe run 46 4 case=d3 threads=1 ck=ck_f2 show=1
+settings: case d3 with 1 start graph(s), Cfg { n: 46, d: 4, f: 7, all: 70368744177663, girth: 4, kmax: 255, look: 2, xkid: 9000, rule: 0, stop: 1, exact: 9000, dd: true, dd2: false, nodd: false, lt: 0.0, ab: 1.1, eps: 0.0, rs: 0, re: 0, rk: 5, k0: 3000, kb: 1000, red: true, wm: 11, ws: 0, strict: false, lookh: 0, maxh: 3, quad: 0, qm: 3, forb: [], look2: 0, batch: 300, slow: false, fault: 0 }
+  d3 edges=25 states=1 waiting=0 classes=0 closures=0 t=0s cpu=0s
+  d3 edges=30 states=1 waiting=1 classes=1 closures=13 t=0s cpu=0s
+  d3 edges=33 states=1 waiting=0 classes=2 closures=17 t=0s cpu=0s
+  children kept by the closure 2, different ones 2
+CASE n=46 d=4 d3: starts=1 classes=3 closures=21 solutions=0 unsure=0 complete=true time=0.7s cpu=0.0s
+STAT time: own closure of the states 28.7% (814 kcycles each), children 61.7% (292), rest 9.6%
+STAT closures 21 (7440 us each): passes 2.90, reaching the tables 1.76, rounds 4.81, stars tested 606; dead by [0.0, 0.0, 0.0, 0.048, 0.619, 0.0, 0.0, 0.0]
+RESULT n=46 d=4 graphs=0 by_case=[] classes=3 unsure=0 complete=true time=4.2s cpu=0.2s
